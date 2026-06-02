@@ -1,0 +1,18 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 02 Jun 2026 12:30:05 at https://pineneedleandembroiderytetonvalley.com +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://pineneedleandembroiderytetonvalley.com -O1 "C:\My Web Sites\hudson" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+12:30:27	Error: 	"Not Found" (404) at link https://pineneedleandembroiderytetonvalley.com/assets/images/dtg-wagon.jpg|assets/images/dtg-photo-1.jpg|assets/images/dtg-photo-2.jpg (from https://pineneedleandembroiderytetonvalley.com/)
+12:30:27	Error: 	"Not Found" (404) at link https://pineneedleandembroiderytetonvalley.com/assets/images/vinyl-mountain-host.jpg|assets/images/vinyl-grand-targhee.jpg|assets/images/IMG_7206.jpg (from https://pineneedleandembroiderytetonvalley.com/)
+12:30:27	Error: 	"Not Found" (404) at link https://pineneedleandembroiderytetonvalley.com/assets/images/IMG_7201.jpg|assets/images/IMG_7203.jpg|assets/images/plastic-hat.jpg|assets/images/emb-terawulf-hat.jpg (from https://pineneedleandembroiderytetonvalley.com/)
+12:30:27	Error: 	"Not Found" (404) at link https://pineneedleandembroiderytetonvalley.com/assets/images/custom-main.jpg|assets/images/custom-patches.jpg|assets/images/custom-bear-towel.jpg|assets/images/custom-moose.jpg|assets/images/custom-collection.jpg|assets/images/custom-fuzzy-bear.jpg|assets/images/custom-embrace-your-wild.jpg|assets/images/custom-yrp-shoes.jpg|assets/images/custom-towels-bear-fish.jpg|assets/images/custom-towel-southwest.jpg|assets/images/custom-towel-elk.jpg|assets/images/IMG_7215.jpg (from https://pineneedleandembroiderytetonvalley.com/)
+12:30:27	Error: 	"Not Found" (404) at link https://pineneedleandembroiderytetonvalley.com/assets/images/locally-crafted.jpg|assets/images/local-shop.jpg|assets/images/local-hat.jpg|assets/images/IMG_7196.jpg (from https://pineneedleandembroiderytetonvalley.com/)
+12:30:27	Error: 	"Not Found" (404) at link https://pineneedleandembroiderytetonvalley.com/assets/images/showroom-shelves.jpg|assets/images/showroom-racks.jpg|assets/images/showroom-hivis-rack.jpg|assets/images/showroom-tvrc-rack.jpg|assets/images/IMG_7211.jpg|assets/images/IMG_7214.jpg (from https://pineneedleandembroiderytetonvalley.com/)
+12:30:27	Error: 	"Not Found" (404) at link https://pineneedleandembroiderytetonvalley.com/assets/images/IMG_7191.jpg|assets/images/IMG_7192.jpg (from https://pineneedleandembroiderytetonvalley.com/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 24 seconds : 45 links scanned, 37 files written (25447113 bytes overall) [25439558 bytes received at 1059981 bytes/sec], 162212 bytes transferred using HTTP compression in 11 files, ratio 36%, 15.0 requests per connection
+(7 errors, 0 warnings, 0 messages)
